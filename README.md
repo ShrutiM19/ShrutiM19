@@ -1,4 +1,4 @@
-<img src="assets/banner.gif" width="100%" alt="Pixel art London under a blue sky, with Tower Bridge, the London Eye, Big Ben and a red bus. A woman in a wine beret and long black coat paints a rising bar chart, with five lambs around her. Text reads: Shruti M, Data and AI Storyteller. Every dataset has one lamb that wandered off.">
+<img src="assets/banner.gif" width="100%" alt="Pixel art London under a blue sky, with Tower Bridge, the London Eye, Big Ben and a red bus. A woman in a wine beret and long black coat paints a rising bar chart, with five lambs around her. Text reads: Shruti M, Data and AI Analyst. Analytics, data products and applied AI.">
 
 ### Data & AI Analyst
 
