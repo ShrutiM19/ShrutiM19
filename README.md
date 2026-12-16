@@ -1,10 +1,13 @@
 <img src="assets/banner.gif" width="100%" alt="Pixel art London under a blue sky, with Tower Bridge, the London Eye, Big Ben and a red bus. A woman in a wine beret and long black coat paints a rising bar chart, with five lambs around her. Text reads: Shruti M, Data and AI Storyteller. Every dataset has one lamb that wandered off.">
 
-### Once upon a dataset...
+### Data & AI Analyst
 
-...most of the numbers stood together in a tidy flock. But there is always one that wanders off. Most people call it an outlier. I follow it, because **that is usually where the story is.**
+Data and AI professional with 7 years of experience across five industries, including news media, marketing, litigation finance and robotics. I build data products from the ground up and turn complex data into product, growth and investment decisions.
 
-I'm Shruti, a data and AI analyst with 7 years across news media, marketing, litigation finance, fintech and robotics. I build data products from scratch and make them clear enough, and beautiful enough, that people want to act on them.
+- **Focus:** data analytics, data products and applied AI
+- **Experience:** audience and subscription analytics, investment modelling, machine learning, NLP and LLM applications
+- **Currently building:** [nr6-fleet-os](https://github.com/ShrutiM19/nr6-fleet-os), a fleet analytics platform for robots from different manufacturers
+- **Education:** MSc in Digital Marketing and Analytics, MBA, Bachelor's in IT
 
 <br>
 
@@ -48,12 +51,12 @@ I'm Shruti, a data and AI analyst with 7 years across news media, marketing, lit
 
 | | Project | What it does |
 |:-:|---|---|
-| **1** | [nr6-fleet-os](https://github.com/ShrutiM19/nr6-fleet-os) · [live app](https://nr6-fleet-os.streamlit.app) | Robots from different makers, speaking one language. In my simulated fleet, one robot loses more each month than the other eight make. |
-| **4** | [prism](https://github.com/ShrutiM19/prism) | Fintech reports and live news, blended into one analyst brief. |
-| **10** | [verdictiq](https://github.com/ShrutiM19/verdictiq) | Screens legal cases on your own device, so nothing confidential leaves it. |
-| **7** | [renewable-energy-sentiment](https://github.com/ShrutiM19/renewable-energy-sentiment) | Can 392 news articles hint at where green money is going? |
-| **5** | [fintech-analytics-platform](https://github.com/ShrutiM19/fintech-analytics-platform) | 50,000 synthetic bank transactions, from raw mess to tested model. |
-| **3** | [marksignal](https://github.com/ShrutiM19/marksignal) | Drop in a campaign file, get the plain-English story back. |
+| **1** | [nr6-fleet-os](https://github.com/ShrutiM19/nr6-fleet-os) · [live app](https://nr6-fleet-os.streamlit.app) | Fleet analytics platform that standardises data from different robot brands, with fault prediction, anomaly detection and unit economics (simulated data). |
+| **4** | [prism](https://github.com/ShrutiM19/prism) | RAG and live news platform that generates structured fintech intelligence briefs. |
+| **10** | [verdictiq](https://github.com/ShrutiM19/verdictiq) | On-device AI tool that screens litigation finance cases and scores risk, with no data sent to external servers. |
+| **7** | [renewable-energy-sentiment](https://github.com/ShrutiM19/renewable-energy-sentiment) | NLP sentiment analysis and investment signal scoring across 392 renewable energy articles. |
+| **5** | [fintech-analytics-platform](https://github.com/ShrutiM19/fintech-analytics-platform) | Analytics engineering pipeline with dbt and DuckDB, built on 50,000 synthetic bank transactions. |
+| **3** | [marksignal](https://github.com/ShrutiM19/marksignal) | Marketing dashboard with AI-written insights and recommendations from campaign data. |
 
 <details>
 <summary><b>All other projects</b></summary>
@@ -67,9 +70,9 @@ I'm Shruti, a data and AI analyst with 7 years across news media, marketing, lit
 
 ## Stats
 
-<img src="assets/stats.gif" width="100%" alt="Pixel art stats panel. 15 projects, 6 sectors, 6.1 thousand lines of code, 20 skills, 7 years in data. Languages: Python 65 percent, SQL 22 percent, JavaScript and web 13 percent. Projects by sector: fintech 7, media 3, product 2, robotics 1, legal 1, energy 1. Code by sector: fintech 44 percent, robotics 28, product 16, media 5, energy 5, legal 2.">
+<img src="assets/stats.gif" width="100%" alt="Stats shown as a pixel art exhibition. A tapestry of 100 tiles shows languages by lines of code: Python 65 percent, SQL 22 percent, JavaScript and web 13 percent. A hanging mobile of 15 discs shows 15 projects. Seven nested arches show 7 years in data. A woman in a beret and two lambs look at the artwork.">
 
-<sub>Languages and code by sector are shares of lines of code in my public projects, December 2026.</sub>
+<sub>Languages are shares of lines of code in my public projects, December 2026.</sub>
 
 <br>
 
