@@ -78,7 +78,7 @@ From the first SQL query to a live AI tool, I have done it across news media, ma
 
 <img src="assets/stats.gif" width="100%" alt="Stats shown as a pixel art exhibition. A tapestry of 100 tiles shows languages by lines of code: Python 65 percent, SQL 22 percent, JavaScript and web 13 percent. A hanging mobile of 15 discs shows 15 projects. Six nested arches show 6 sectors: fintech, media, product, robotics, legal and energy. A woman in a beret and two lambs look at the artwork.">
 
-<sub>Languages are shares of lines of code in my public projects, December 2026.</sub>
+<sub>Based on the code in my public projects.</sub>
 
 <br>
 
