@@ -1,13 +1,19 @@
 <img src="assets/banner.gif" width="100%" alt="Pixel art London under a blue sky, with Tower Bridge, the London Eye, Big Ben and a red bus. A woman in a wine beret and long black coat paints a rising bar chart, with five lambs around her. Text reads: Shruti M, Data and AI Analyst. Analytics, data products and applied AI.">
 
-### Data & AI Analyst
+### I turn complex data into products and decisions people can use.
 
-Data and AI professional with 7 years of experience across five industries, including news media, marketing, litigation finance and robotics. I build data products from the ground up and turn complex data into product, growth and investment decisions.
+From the first SQL query to a live AI tool, I have done it across news media, marketing, litigation finance and robotics.
 
-- **Focus:** data analytics, data products and applied AI
-- **Experience:** audience and subscription analytics, investment modelling, machine learning, NLP and LLM applications
-- **Currently building:** [nr6-fleet-os](https://github.com/ShrutiM19/nr6-fleet-os), a fleet analytics platform for robots from different manufacturers
-- **Education:** MSc in Digital Marketing and Analytics, MBA, Bachelor's in IT
+## What I can do for your team
+
+| When you need to | I can deliver | See the work |
+|---|---|---|
+| **Spot problems before they cost you** | Machine learning for fault prediction and anomaly detection, with live dashboards | [nr6-fleet-os](https://github.com/ShrutiM19/nr6-fleet-os) · [try it live](https://nr6-fleet-os.streamlit.app) |
+| **Get answers from your own documents** | AI assistants that combine your files with live information (RAG) | [prism](https://github.com/ShrutiM19/prism) |
+| **Use AI without exposing private data** | AI tools that run entirely on your own device | [verdictiq](https://github.com/ShrutiM19/verdictiq) |
+| **Know which customers matter, and who may leave** | Lifetime value, churn and customer segmentation | [Fintech-customer-analysis](https://github.com/ShrutiM19/Fintech-customer-analysis) |
+| **Trust the numbers in every report** | Tested, documented data models from raw data to dashboard | [fintech-analytics-platform](https://github.com/ShrutiM19/fintech-analytics-platform) |
+| **Find out if a change really worked** | A/B tests with a clear recommendation, not just a p-value | [saas-ab-testing](https://github.com/ShrutiM19/saas-ab-testing) |
 
 <br>
 
@@ -70,7 +76,7 @@ Data and AI professional with 7 years of experience across five industries, incl
 
 ## Stats
 
-<img src="assets/stats.gif" width="100%" alt="Stats shown as a pixel art exhibition. A tapestry of 100 tiles shows languages by lines of code: Python 65 percent, SQL 22 percent, JavaScript and web 13 percent. A hanging mobile of 15 discs shows 15 projects. Seven nested arches show 7 years in data. A woman in a beret and two lambs look at the artwork.">
+<img src="assets/stats.gif" width="100%" alt="Stats shown as a pixel art exhibition. A tapestry of 100 tiles shows languages by lines of code: Python 65 percent, SQL 22 percent, JavaScript and web 13 percent. A hanging mobile of 15 discs shows 15 projects. Six nested arches show 6 sectors: fintech, media, product, robotics, legal and energy. A woman in a beret and two lambs look at the artwork.">
 
 <sub>Languages are shares of lines of code in my public projects, December 2026.</sub>
 
