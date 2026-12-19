@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/renaissance-spreadsheet.jpg" width="100%" alt="Renaissance scholars and contemporary professionals explore a vast spreadsheet. Original conceptual artwork with illustrative data.">
+  <img src="assets/renaissance-dreamscape.jpg" width="100%" alt="A Renaissance-inspired woman unfurls a manuscript into a modern spreadsheet, where classical scholars and contemporary analysts discover patterns in data. Original conceptual artwork.">
 </p>
 
 # Shruti M
