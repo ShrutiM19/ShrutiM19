@@ -8,7 +8,52 @@
 
 I turn complex data into products and decisions people can use. My work spans digital media, marketing, litigation finance, robotics and financial analytics.
 
-<p align="center"><a href="#selected-work">Explore projects</a> · <a href="#technical-toolkit">Technical toolkit</a> · <a href="#research--experimentation">Research archive</a> · <a href="https://nr6-fleet-os.streamlit.app">Try a live demo</a></p>
+<p align="center"><a href="#explore-the-gallery">Enter the gallery</a> · <a href="#selected-work">Explore projects</a> · <a href="#technical-toolkit">Technical toolkit</a> · <a href="#research--experimentation">Research archive</a> · <a href="https://nr6-fleet-os.streamlit.app">Try a live demo</a></p>
+
+## Explore the gallery
+
+<p align="center">
+  <a href="#selected-work"><img src="assets/renaissance/analytical-journey.svg" width="100%" alt="A small animated robot moves between four Renaissance-inspired exhibits: observe, understand, experiment and decide. Select to explore the project gallery."></a>
+</p>
+
+### The analyst's challenge
+
+Two decisions from the projects below. Choose an answer to reveal the reasoning, then inspect the evidence.
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>01 · The growth decision</h3>
+        <sub>Marksignal · Marketing analytics</sub>
+        <p>Email generated £9,240 of attributed revenue on £1,200 spend in the bundled sample. What should we do next?</p>
+        <details>
+          <summary>Increase the budget immediately.</summary>
+          <p><b>Not yet.</b> The 7.7× sample ROAS is promising, but it does not establish incremental revenue, contribution margin, or whether the channel can scale.</p>
+        </details>
+        <details>
+          <summary>Test incremental profit from more spend.</summary>
+          <p><b>Better decision.</b> Test a targeted increase against a holdout, define a margin-based success metric and check whether the extra spend creates additional profit.</p>
+        </details>
+        <p><a href="https://github.com/ShrutiM19/marksignal/blob/main/marksignal.jsx">Inspect the metric calculations →</a></p>
+      </td>
+      <td width="50%" valign="top">
+        <h3>02 · The robotics decision</h3>
+        <sub>NR6 Fleet OS · Predictive maintenance</sub>
+        <p>Adding motor temperature to a fault model improved held-out AUC from 0.71 to 0.82 on simulated telemetry. Would you deploy it to a real fleet?</p>
+        <details>
+          <summary>Deploy now; the AUC improved.</summary>
+          <p><b>Not yet.</b> Simulated results cannot establish real-world performance, and AUC alone does not tell us how many false alarms operators would receive.</p>
+        </details>
+        <details>
+          <summary>Validate real telemetry and alert costs first.</summary>
+          <p><b>Better decision.</b> Run a monitored trial, evaluate real fault labels, calibration and the precision/recall trade-off at operational thresholds before deploying.</p>
+        </details>
+        <p><a href="https://github.com/ShrutiM19/nr6-fleet-os/blob/main/docs/images/chart_auc.png">Inspect the model comparison →</a></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## Selected work
 
