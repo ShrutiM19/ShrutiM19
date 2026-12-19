@@ -18,7 +18,7 @@ Choose a question below to uncover the approach, result and code.
   <tbody>
     <tr>
       <td width="50%" valign="top">
-        <a href="https://github.com/ShrutiM19/nr6-fleet-os"><img src="assets/spreadsheet-projects/nr6.jpg" width="100%" alt="Miniature autonomous robots traverse spreadsheet warehouse lanes toward a charging station."></a>
+        <a href="https://github.com/ShrutiM19/nr6-fleet-os"><img src="assets/spreadsheet-projects/nr6-robot-fleet.jpg" width="100%" alt="A miniature mixed fleet of humanoid, cleaning, delivery and mobile robots explores spreadsheet warehouse lanes."></a>
         <h3><a href="https://github.com/ShrutiM19/nr6-fleet-os">NR6 Fleet OS</a></h3>
         <sub>Robotics · Applied machine learning</sub>
         <p>Fleet telemetry, anomaly detection, fault prediction and unit economics using simulated robot data.</p>
@@ -30,7 +30,7 @@ Choose a question below to uncover the approach, result and code.
         </details>
       </td>
       <td width="50%" valign="top">
-        <a href="https://github.com/ShrutiM19/verdictiq"><img src="assets/spreadsheet-projects/verdictiq.jpg" width="100%" alt="A Renaissance jurist reviews case files in a risk-assessment spreadsheet, including a protected compartment."></a>
+        <a href="https://github.com/ShrutiM19/verdictiq"><img src="assets/spreadsheet-projects/verdictiq-lady-justice.jpg" width="100%" alt="Blindfolded Lady Justice holds golden scales beside sealed case files and a lockable glass document compartment on a risk assessment spreadsheet."></a>
         <h3><a href="https://github.com/ShrutiM19/verdictiq">VerdictIQ</a></h3>
         <sub>LegalTech · On-device AI</sub>
         <p>Privacy-first litigation finance case screening and risk scoring designed for local processing.</p>
@@ -94,7 +94,7 @@ Choose a question below to uncover the approach, result and code.
 
 ## Technical toolkit
 
-<img src="assets/renaissance/toolkit.jpg" width="100%" alt="A monumental keyboard inhabited by miniature Renaissance scholars and modern analysts.">
+<img src="assets/renaissance/toolkit-clouds.jpg" width="100%" alt="A monumental keyboard emerging from pale blue clouds, inhabited by miniature Renaissance scholars and modern analysts.">
 
 | Discipline | Tools |
 |:---|:---|
@@ -105,7 +105,7 @@ Choose a question below to uncover the approach, result and code.
 
 ## Research & experimentation
 
-<img src="assets/renaissance/archive.jpg" width="100%" alt="A quiet museum of modern data installations explored by classical scholars and contemporary analysts.">
+<img src="assets/renaissance/archive-clouds.jpg" width="100%" alt="A luminous Renaissance gallery of framed art and analytical data exhibits, open to blue sky and clouds.">
 
 **Customer & growth analytics** — [Fintech customer analysis](https://github.com/ShrutiM19/Fintech-customer-analysis) · [Neoflow acquisition analytics](https://github.com/ShrutiM19/neoflow-acquisition-analytics)
 
